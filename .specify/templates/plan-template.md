@@ -31,7 +31,12 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+Based on updated constitution (v1.1.0):
+- Verify modular architecture supports AI chatbot integration
+- Confirm non-destructive extension principles are followed
+- Ensure agent-first design requirements are met
+- Validate persistence rule compliance
+- Check security-first approach for chatbot functionality
 
 ## Project Structure
 

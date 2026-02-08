@@ -84,11 +84,11 @@
 
 ### Functional Requirements
 
-- **FR-001**: System MUST [specific capability, e.g., "allow users to create accounts"]
-- **FR-002**: System MUST [specific capability, e.g., "validate email addresses"]  
-- **FR-003**: Users MUST be able to [key interaction, e.g., "reset their password"]
-- **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
-- **FR-005**: System MUST [behavior, e.g., "log all security events"]
+- **FR-001**: System MUST maintain all existing functionality without disruption
+- **FR-002**: System MUST provide AI chatbot interface for task management
+- **FR-003**: Users MUST be able to interact with tasks through natural language
+- **FR-004**: System MUST persist conversation state in database
+- **FR-005**: System MUST authenticate users before allowing chatbot access
 
 *Example of marking unclear requirements:*
 
